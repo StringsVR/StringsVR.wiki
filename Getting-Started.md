@@ -2,6 +2,7 @@
 
 # Getting Started
 Here you will find everything you need to know and build StringsVR. If you have any questions or need help DM me on discord @stringsbutalt.
+These docs are RLLY barebones rn and not very detailed. I would wait a bit till I finish these.
 
 **(NOTE: StringsVR is NOT a standalone headset is a extra layer to be added to HadesVR or Relativity for Wireless Ability)**
 
@@ -39,9 +40,59 @@ Set the Application Name to "VR". Navigate to "Command Preparations" & "Click Ne
 
 Navigate to "Detached Commands" & "Add Detached Commands". Paste the directory of \VR-Middleware\vr.bat into the textbox. Scroll Down and click "Save"
 
+
+### USB/IP
+
+ - Navigate to "\VR-Middleware\USBIP".
+ - Install usbip_test.pfx (password: usbip)
+ - Certificate should be installed into
+ - "Trusted Root Certification Authority" in "Local Computer" (not current user) and "Trusted Publishers" in "Local Computer" (not current user
+ - Run CMD as Administrator and run the command "bcdedit.exe /set TESTSIGNING ON" and restart your PC.
+
 ### Monitor Switcher
 Monitor Switcher is used to switch the sunshine stream to the Virtual Display which is what your VR screen will be streamed on.
 
-**TODO**
+**(NOTE: Come back to this step after you have setup Moonlight & Sunshine)**
 
-##Setup On Pi
+Stream your PC to another device such as a phone or your RPI4 while doing this step **THIS IS REQUIRED**. 
+
+ - Navigate to "\VR-Middleware\MPS", open "MonitorSwitcherGUI.exe", it will now appear on your side bar.
+
+ - Navigate to Win10 Settings -> Display. Scroll down to multiple displays and make sure its set to "Extend These Displays". 
+ 
+ - Go to your side bar and click the Monitor. Save Profile -> New Profile. Name it "pc" -> Ok.
+
+ - Navigate back to Win10 Settings -> Display. Scroll down to multiple displays and make sure its set to "Show only Blank" (Blank should be the number of your virtual monitor).
+
+ - If done right your screen will flash black and you'll be on the 2nd display. 
+
+ - Go to your side bar and click the Monitor. Save Profile -> New Profile. Name it "vr" -> Ok.
+
+ - Go to your side bar and click the Monitor. Click pc.
+
+ - Navigate to "\VR-Middleware\vr.bat". Replace USER with your account on both lines its used.
+
+**"\MPS\MonitorSwitcher.exe -load:C:\Users\USER\AppData\Roaming\MonitorSwitcher\Profiles\"**
+
+
+
+## Setup On Pi
+
+### USB/IP
+On Your Pi4 (Make sure to have PiOS no desktop). 
+
+ - Run "sudo apt-get install usbip"
+ - Run "sudo modprobe vhci-hcd"
+ - Run "sudo modprobe  usbip-host"
+
+Now Insert The Hades/Relativity USB Board into the Pi4.
+
+ - Run "sudo usbip list -l"
+ - Search for the Arduino Device (Assuming you have one device connected to your Pi4 it should be 1-1.1 or 1-1.2, but this may not always be the case)
+ - Run "sudo usbip bind -b PORT" (Port Ex. 1-1.1, 1-1.3)
+ - Go back to your windows machine and locate \VR-Middleware\config.ini. Change the IP to the internal IP of your Pi4 & Port to the on you just binded.
+
+**(NOTE: U have to do all of this (except change config.ini every time you launch. StringsVR is still a work in progress and setup bootup automation is not done yet (Cause idk how to do that lol. if u know how lmk. ))**
+
+### Moonlight-QT
+There is already a wonderful and detailed guide for setting up the RPI4 with moonlight [here](https://github.com/moonlight-stream/moonlight-docs/wiki/Installing-Moonlight-Qt-on-Raspberry-Pi-4).
