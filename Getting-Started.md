@@ -19,6 +19,8 @@ Run "installCert.bat" as Administrator.
 Open Device Manager
 Click on any device. Navigate to the top and click Action -> Add legacy hardware.
 
+![1](https://github.com/StringsVR/StringsVR/blob/main/Wiki/Win/Virtual%20Display/1.png)
+
 Click Next -> Next -> Next -> Next -> Have Disk.
 
 Navigate back to "VR-Middleware/Virtual Display/" and select "iddsampledriver.inf"
