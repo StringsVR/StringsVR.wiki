@@ -4,7 +4,7 @@
 Here you will find everything you need to know and build StringsVR. If you have any questions or need help DM me on discord @stringsbutalt.
 These docs are RLLY barebones rn and not very detailed. I would wait a bit till I finish these.
 
-**(NOTE: StringsVR is NOT a standalone headset is a extra layer to be added to HadesVR or Relativity for Wireless Ability)**
+**(NOTE: StringsVR is NOT yet a standalone headset is a extra layer to be added to HadesVR or Relativity for Wireless Ability)**
 
 # Software
 
