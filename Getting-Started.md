@@ -46,6 +46,8 @@ Set the Application Name to "VR". Navigate to "Command Preparations" & "Click Ne
 
 Navigate to "Detached Commands" & "Add Detached Commands". Paste the directory of \VR-Middleware\vr.bat into the textbox. Scroll Down and click "Save"
 
+![1](https://github.com/StringsVR/StringsVR/blob/main/Wiki/Win/Sunshine/1.png)
+
 
 ### USB/IP
 
