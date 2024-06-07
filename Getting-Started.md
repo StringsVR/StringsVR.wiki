@@ -74,6 +74,8 @@ Stream your PC to another device such as a phone or your RPI4 while doing this s
  
  - Go to your side bar and click the Monitor. Save Profile -> New Profile. Name it "pc" -> Ok.
 
+![1](https://github.com/StringsVR/StringsVR/blob/main/Wiki/Win/MPS/1.png)
+
  - Navigate back to Win10 Settings -> Display. Scroll down to multiple displays and make sure its set to "Show only Blank" (Blank should be the number of your virtual monitor).
 
  - If done right your screen will flash black and you'll be on the 2nd display. 
@@ -86,7 +88,7 @@ Stream your PC to another device such as a phone or your RPI4 while doing this s
 
 **"\MPS\MonitorSwitcher.exe -load:C:\Users\USER\AppData\Roaming\MonitorSwitcher\Profiles\"**
 
-
+![2](https://github.com/StringsVR/StringsVR/blob/main/Wiki/Win/MPS/2.png)
 
 ## Setup On Pi
 
