@@ -53,6 +53,10 @@ Navigate to "Detached Commands" & "Add Detached Commands". Paste the directory o
 
  - Navigate to "\VR-Middleware\USBIP".
  - Install usbip_test.pfx (password: usbip)
+
+![1](https://github.com/StringsVR/StringsVR/blob/main/Wiki/Win/USBIP/1.png)
+![2](https://github.com/StringsVR/StringsVR/blob/main/Wiki/Win/USBIP/2.png)
+
  - Certificate should be installed into
  - "Trusted Root Certification Authority" in "Local Computer" (not current user) and "Trusted Publishers" in "Local Computer" (not current user
  - Run CMD as Administrator and run the command "bcdedit.exe /set TESTSIGNING ON" and restart your PC.
