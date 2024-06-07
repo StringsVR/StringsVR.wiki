@@ -23,6 +23,8 @@ Click on any device. Navigate to the top and click Action -> Add legacy hardware
 
 Click Next -> Next -> Next -> Next -> Have Disk.
 
+![2](https://github.com/StringsVR/StringsVR/blob/main/Wiki/Win/Virtual%20Display/2.png)
+
 Navigate back to "VR-Middleware/Virtual Display/" and select "iddsampledriver.inf"
 
 Click Next -> Next -> Finish.
@@ -32,6 +34,8 @@ If done correctly your screen should flash and you should hear a new device conn
 Go to Win10 Settings -> Display.
 
 You should see a new display added. Click on that display scroll down to "Display resolution" and select the resolution of your HMD Screen.
+
+![3](https://github.com/StringsVR/StringsVR/blob/main/Wiki/Win/Virtual%20Display/3.png)
 
 ### Sunshine
 Install [Sunshine](https://github.com/LizardByte/Sunshine/releases/download/v2024.601.193044/sunshine-windows-installer.exe)
